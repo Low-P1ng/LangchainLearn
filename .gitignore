@@ -1,0 +1,8 @@
+learnlangchain/
+__pycache__/
+*.pyc
+.env
+.DS_Store
+.chroma/
+chroma/
+.env

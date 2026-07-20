@@ -1,0 +1,8 @@
+HumanMessage(content="I want to request a refund for my order #12345.")
+AIMessage(content="Your refund request for order #12345 has been initiated. It will be processed in 3-5 business)
+
+
+{'sentiment': 'Positive', 'summary': "The reviewer is extremely satisfied with their Samsung Galaxy S24 Ultra, praising its powerful performance, long batterylife, and excellent camera capabilities. However, they also mention some drawbacks, including the phone's size and weight making it uncomfortable for one-handed use, the existence of bloatware, and a high price tag.", 'pros': ['Insanely powerful processor (great for gaming and productivity)', 'Stunning 200MP camera with incredible zoom capabilities', 'Long battery life with fast charging', 'S-Pen support is unique and useful'], 'cons': ['Bulky and heavy-not great for one-handed use', 'Bloatware still exists in One UI', 'Expensive compared to competitors']}
+
+
+key_themes=['Performance', 'Camera', 'Battery Life', 'Design/Build Quality', 'Software'] summary='<strong>Review Summary:</strong> The Samsung Galaxy S24 Ultra is a powerful device that offers exceptional performance, a stunning camera, and long battery life. However, it comes with some drawbacks such as a bulky design, bloatware, and an expensive price tag.' sentiment='neg' pros=None cons=None

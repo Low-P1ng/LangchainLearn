@@ -1,0 +1,6 @@
+from langchain_community.document_loaders import WebBaseLoader
+
+loader = WebBaseLoader('https://www.amazon.in/ForMen-Prolong-Spray-Easy-Pocket/dp/B0FQJLQ3Z3/ref=sr_1_1?dib=eyJ2IjoiMSJ9.wX1uAjzfVgzFdULOqajXvHL9WvHMjTBAp-kFAgvKoB8MfpmR7uoEJIWSDPwthM3sUIP3rxofY_Y5H3zBQ023EejJhBZruHLLhMET8_vsNzhwrQdu03POFV29h2gV9i7I5L6qMVrOqMpPVDmvuID7iXqrCSBrl-5dffHhwoJsM7jawoUXgX1G46i3M_rq8y44CJPHa24ugTDN6XnkRn-H3Ey2YDvsSO3FQzMPWwbECOUpYVDSg7QFu4Q4vhgxUZv9526KPiQpJqDbdFmRfKiACaDjiKRj5KjFoGmJdQqB4wA.0yuZpXlF13lAsGeclYQQS-EnJyYSIqMQaSvwZU5FD8Y&dib_tag=se&keywords=delay+spray&qid=1784198713&sr=8-1')
+
+doc= loader.load()
+print(doc[0].page_content)
